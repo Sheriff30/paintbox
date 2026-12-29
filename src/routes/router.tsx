@@ -1,0 +1,103 @@
+import { lazy, Suspense } from 'react';
+import { createBrowserRouter, type RouteObject } from 'react-router';
+
+import { AppLayout, AuthGuard, AuthLayout, ErrorBoundary } from '@layouts';
+
+import { appBlockRoutes, bareBlockRoutes, BlockErrorElement } from '../blocks';
+import PaintPage from '@pages/paint/PaintPage';
+
+import { FULL_ROUTES_PATH } from './routes';
+import { NotFound } from './RoutePlaceholders';
+
+const ExplorePage = lazy(() => import('@pages/explore/ExplorePage'));
+const MinePage = lazy(() => import('@pages/mine/MinePage'));
+const LoginPage = lazy(() => import('@pages/auth/LoginPage'));
+
+const ResetPasswordPage = lazy(() => import('@pages/auth/ResetPasswordPage'));
+const SignUpPage = lazy(() => import('@pages/auth/SignUpPage'));
+const ForgotPasswordPage = lazy(() => import('@pages/auth/ForgotPasswordPage'));
+
+// A block's error page (kit:add system-pages) replaces the kit's when one is added; it loads only when a route fails.
+const RouteError = BlockErrorElement ?? ErrorBoundary;
+
+export const router = createBrowserRouter([
+  // The app itself: open to visitors, who are guests until they sign up.
+  {
+    element: <AppLayout />,
+    errorElement: (
+      <Suspense>
+        <RouteError />
+      </Suspense>
+    ),
+    children: [
+      { path: FULL_ROUTES_PATH.HOME.INDEX, element: <PaintPage /> },
+      { path: FULL_ROUTES_PATH.EXPLORE, element: <ExplorePage /> },
+      { path: FULL_ROUTES_PATH.MINE, element: <MinePage /> },
+      { element: <AuthGuard />, children: appBlockRoutes },
+    ],
+  },
+
+  // Outside the sign-in layout, which would send the session in the email's link straight on to the app.
+  {
+    path: FULL_ROUTES_PATH.AUTH.RESET_PASSWORD,
+    element: (
+      <Suspense>
+        <ResetPasswordPage />
+      </Suspense>
+    ),
+  },
+
+  // Sign in and password reset; a signed-in visitor is sent on to ?next= or the dashboard
+  {
+    path: FULL_ROUTES_PATH.AUTH.INDEX,
+    element: <AuthLayout />,
+    errorElement: (
+      <Suspense>
+        <RouteError />
+      </Suspense>
+    ),
+    children: [
+      {
+        path: FULL_ROUTES_PATH.AUTH.LOGIN,
+        element: (
+          <Suspense>
+            <LoginPage />
+          </Suspense>
+        ),
+      },
+      {
+        path: FULL_ROUTES_PATH.AUTH.SIGN_UP,
+        element: (
+          <Suspense>
+            <SignUpPage />
+          </Suspense>
+        ),
+      },
+      {
+        path: FULL_ROUTES_PATH.AUTH.FORGOT_PASSWORD,
+        element: (
+          <Suspense>
+            <ForgotPasswordPage />
+          </Suspense>
+        ),
+      },
+    ],
+  },
+
+  // Blocks' pages without the app shell; a block's 404 comes before the one below, so it wins. The pathless parent
+  // gives them the error page (e.g. when their chunk fails to load).
+  {
+    errorElement: (
+      <Suspense>
+        <RouteError />
+      </Suspense>
+    ),
+    children: bareBlockRoutes,
+  },
+
+  // Catch-all 404
+  {
+    path: '*',
+    element: <NotFound />,
+  },
+]);

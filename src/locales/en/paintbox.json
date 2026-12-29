@@ -1,0 +1,252 @@
+{
+  "title": "Paintbox, a colour palette generator",
+  "app": "Paintbox",
+  "view": "View",
+  "views": {
+    "palette": "Palette",
+    "preview": "Preview"
+  },
+  "night": "Dark preview",
+  "history": "History",
+  "undo": "Undo",
+  "redo": "Redo",
+  "undone": "Undone.",
+  "redone": "Redone.",
+  "palette": "the palette",
+  "pages": "Pages",
+  "retry": "Try again",
+  "failed": "That didn’t go through. Try again.",
+  "nav": {
+    "paint": "Make a palette",
+    "wall": "Explore",
+    "mine": "My palettes"
+  },
+  "lock": "Lock",
+  "locked": "Locked",
+  "lockName": "Lock {{color}}",
+  "copyName": "Copy {{name}}",
+  "copied": "Copied {{name}}",
+  "notCopied": "Couldn’t copy {{name}}. Try again.",
+  "allLocked": "All five colours are locked. Unlock one to get new colours.",
+  "newColors": "New colours: {{colors}}.",
+  "lockedCount_one": "One locked.",
+  "lockedCount_other": "{{count}} locked.",
+  "picked": "{{mode}} picked. Generate to use it.",
+  "type": "Palette type",
+  "tapGenerate": "Tap Generate",
+  "pressGenerate": "Press Generate to use it",
+  "generate": "Generate",
+  "space": "Space",
+  "modes": {
+    "random": "Random",
+    "monochrome": "Monochrome",
+    "analogous": "Analogous",
+    "complementary": "Complementary",
+    "triadic": "Triadic"
+  },
+  "about": {
+    "random": "Anything goes, a surprise every time",
+    "monochrome": "One colour, from light to dark",
+    "analogous": "Calm colours that sit side by side",
+    "complementary": "A colour and its opposite, for strong contrast",
+    "triadic": "A bold mix built from three far-apart colours"
+  },
+  "copyPalette": "Copy palette",
+  "copyAs": {
+    "title": "Copy all five colours as",
+    "css": "CSS variables",
+    "cssDone": "Copied as CSS variables",
+    "hex": "Hex codes",
+    "hexDone": "Copied as hex codes",
+    "link": "A link to this palette",
+    "linkDone": "Copied a link to this palette",
+    "linkHint": "Opens these exact colours"
+  },
+  "roles": {
+    "page": "Page",
+    "cards": "Cards",
+    "buttons": "Buttons",
+    "footer": "Footer",
+    "text": "Text"
+  },
+  "tools": {
+    "open": "Tools",
+    "save": "Save this palette",
+    "shades": "Shades and code",
+    "contrast": "Can it be read?",
+    "sight": "Colour blindness",
+    "photo": "Colours from a photo"
+  },
+  "shades": {
+    "title": "Shades",
+    "text": "Each colour from nearly white to nearly black. The underlined one is the colour itself. Press any to copy it.",
+    "format": "Copy as",
+    "css": "CSS",
+    "tailwind": "Tailwind",
+    "json": "JSON",
+    "design": "DESIGN.md",
+    "copy": "Copy all of them",
+    "done": "Copied as {{format}}"
+  },
+  "contrast": {
+    "title": "Can it be read?",
+    "text": "Text needs a contrast of 4.5 to 1 with what is behind it, or 3 to 1 when it is large.",
+    "cards": "Text on cards",
+    "buttons": "Words on a button",
+    "footer": "Words in the footer",
+    "fine": "Easy to read",
+    "fix": "Fix it",
+    "fixName": "Fix: {{name}}",
+    "table": "Every colour, written on every other",
+    "grades": {
+      "AAA": "AAA",
+      "AA": "AA",
+      "large": "Large only",
+      "no": "No"
+    },
+    "onPage": "Text on the page"
+  },
+  "sight": {
+    "title": "Colour blindness",
+    "text": "About one man in twelve sees some colours as the same. This is what your palette looks like to them.",
+    "same": "These look the same: {{pairs}}",
+    "none": {
+      "name": "Most people",
+      "about": "All three kinds of cone"
+    },
+    "deutan": {
+      "name": "No green cones",
+      "about": "Deuteranopia, the most common"
+    },
+    "protan": {
+      "name": "No red cones",
+      "about": "Protanopia: reds also look darker"
+    },
+    "tritan": {
+      "name": "No blue cones",
+      "about": "Tritanopia, very rare"
+    },
+    "mono": {
+      "name": "No colour at all",
+      "about": "Also how a black and white printer sees it"
+    }
+  },
+  "photo": {
+    "title": "Colours from a photo",
+    "text": "The five colours a photo is made of. The photo stays on your device.",
+    "pick": "Choose a photo, or drop one here",
+    "another": "Choose another",
+    "bad": "That file isn’t a photo that can be read.",
+    "use": "Use these colours"
+  },
+  "save": {
+    "title": "Save this palette",
+    "name": "Its name",
+    "show": "Show it to everyone",
+    "showHint": "It joins the wall in Explore, with your name.",
+    "keep": "Save",
+    "done": "Saved to My palettes"
+  },
+  "hues": {
+    "pink": "Something pink",
+    "red": "Something red",
+    "orange": "Something orange",
+    "amber": "Something amber",
+    "olive": "Something olive",
+    "green": "Something green",
+    "teal": "Something teal",
+    "cyan": "Something cyan",
+    "sky": "Sky blue",
+    "blue": "Something blue",
+    "violet": "Something violet",
+    "magenta": "Something magenta",
+    "grey": "Quiet greys"
+  },
+  "wall": {
+    "title": "Paint other people mixed",
+    "text": "Press a strip to copy its colour, or a name to open the palette and keep mixing.",
+    "sort": "Order",
+    "new": "Newest",
+    "liked": "Most liked",
+    "every": "All",
+    "by": "by {{name}}",
+    "yours": "Yours",
+    "like": "Like {{name}}",
+    "more": "Show more"
+  },
+  "mine": {
+    "title": "My palettes",
+    "text": "What you saved. Only you see these, except the ones you showed on the wall.",
+    "empty": "Nothing saved yet",
+    "emptyHint": "Make a palette you like, then save it from Tools.",
+    "start": "Make one",
+    "shown_one": "On the wall, liked once",
+    "shown_other": "On the wall, {{count}} likes",
+    "hidden": "Only you see it",
+    "more": "More for {{name}}",
+    "rename": "Rename",
+    "cancel": "Cancel",
+    "show": "Show it on the wall",
+    "hide": "Take it off the wall",
+    "remove": "Delete"
+  },
+  "sample": {
+    "sentence": "A sample web page in your colours: {{page}} for the page, {{text}} for text, {{cards}} for cards, {{buttons}} for buttons and {{footer}} for the footer.",
+    "night": " It is set dark.",
+    "name": "Fellside",
+    "routes": "Routes",
+    "maps": "Maps",
+    "journal": "Journal",
+    "app": "Get the app",
+    "title": "Find a walk worth the whole weekend",
+    "text": "Fellside plans routes that fit your legs, the weather and the time you’ve got, with a café or a pub along the way.",
+    "plan": "Plan a walk",
+    "see": "See the routes",
+    "near": "Walks near you this weekend",
+    "all": "See all 240 walks",
+    "edge": {
+      "name": "Brackenfold Edge",
+      "about": "11.2 km · 4 hours · circular",
+      "tag": "Hilly"
+    },
+    "water": {
+      "name": "Mirefoot Water",
+      "about": "6.5 km · 2 hours · circular",
+      "tag": "Easy"
+    },
+    "clough": {
+      "name": "Hazel Clough",
+      "about": "8.4 km · 3 hours · there and back",
+      "tag": "Shady in summer"
+    },
+    "last": "Your next walk starts at the front door",
+    "motto": "Walks planned around your legs, the weather and the café.",
+    "legal": "© 2027 Fellside · Privacy · Terms",
+    "columns": {
+      "walks": {
+        "title": "Walks",
+        "links": {
+          "0": "Near you",
+          "1": "Circular",
+          "2": "Family days out"
+        }
+      },
+      "company": {
+        "title": "Company",
+        "links": {
+          "0": "About us",
+          "1": "Journal",
+          "2": "Careers"
+        }
+      },
+      "help": {
+        "title": "Help",
+        "links": {
+          "0": "Walking safely",
+          "1": "Contact",
+          "2": "Get the app"
+        }
+      }
+    }
+  }
+}

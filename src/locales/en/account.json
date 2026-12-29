@@ -1,0 +1,15 @@
+{
+  "skip": "Skip to the content",
+  "open": "{{name}}: your account",
+  "guest": "Your account",
+  "join": "Sign in",
+  "visitor": "You’re a guest",
+  "visitorHint": "What you do here is kept in this browser. An account takes it everywhere.",
+  "signUp": "Create an account",
+  "signIn": "Sign in",
+  "signOut": "Sign out",
+  "light": "Light theme",
+  "dark": "Dark theme",
+  "language": "العربية",
+  "failed": "That didn’t go through. Try again in a moment."
+}
